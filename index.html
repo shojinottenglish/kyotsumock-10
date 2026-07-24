@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>共通テスト模試 10　By Shojinottenglsh</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .fade-in { animation: fadeIn 0.4s ease-in-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    .passage-text { font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.25rem; color: #334155; text-align: justify; }
+    .passage-text.indent { text-indent: 1.5rem; }
+    input[type="radio"]:checked + span, input[type="checkbox"]:checked + span { font-weight: bold; }
+    .handwriting { font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 font-serif text-slate-800 min-h-screen flex flex-col">
+
+  <header class="bg-slate-900 shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3">
+      <h1 class="text-xl md:text-2xl font-bold tracking-widest text-white mb-3">共通テスト模試 10　By Shojinottenglsh</h1>
+      <nav class="flex overflow-x-auto whitespace-nowrap gap-1 pb-1 scrollbar-hide font-sans text-sm">
+        <button id="nav1" onclick="switchTab(1)" class="px-4 py-2 rounded-t-lg bg-blue-600 text-white font-bold transition-all shadow-sm">第1問</button>
+        <button id="nav2" onclick="switchTab(2)" class="px-4 py-2 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第2問</button>
+        <button id="nav3" onclick="switchTab(3)" class="px-4 py-2 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第3問</button>
+        <button id="nav4" onclick="switchTab(4)" class="px-4 py-2 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第4問</button>
+        <button id="nav5" onclick="switchTab(5)" class="px-4 py-2 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第5問</button>
+        <button id="nav6" onclick="switchTab(6)" class="px-4 py-2 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第6問</button>
+        <button id="nav7" onclick="switchTab(7)" class="px-4 py-2 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第7問</button>
+        <button id="nav8" onclick="switchTab(8)" class="px-4 py-2 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第8問</button>
+        <button id="nav9" onclick="switchTab(9)" class="px-4 py-2 rounded-t-lg bg-emerald-700 text-emerald-100 hover:bg-emerald-600 font-bold transition-all ml-1 border-l border-slate-600">総合結果</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl mx-auto w-full p-4 md:p-6 fade-in">
+
+    <section id="tab1" class="tab-content block">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第1問</h2><span class="font-sans text-slate-500 font-bold">(配点 6)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You and your friends are planning a surprise activity for Dan's birthday. You are exchanging text messages.</p>
+          
+          <div class="space-y-4 font-sans text-sm bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div class="bg-white p-3 rounded-lg border shadow-sm">
+              <span class="font-bold text-blue-700">Alex:</span> Hey everyone! Dan's birthday is this Saturday. I was thinking we should take him to the new Escape Room downtown. They have two themes: "The Haunted Mansion" and "Space Station Zero".
+            </div>
+            <div class="bg-white p-3 rounded-lg border shadow-sm">
+              <span class="font-bold text-green-700">Ben:</span> An escape room sounds awesome, but please, not the Haunted Mansion! I hate scary things. I won't be able to solve any puzzles if I'm terrified. 
+            </div>
+            <div class="bg-white p-3 rounded-lg border shadow-sm">
+              <span class="font-bold text-purple-700">Cara:</span> Space Station Zero it is, then! Dan loves sci-fi movies anyway. I checked the website, and it costs $30 per person. Is that okay with everyone?
+            </div>
+            <div class="bg-white p-3 rounded-lg border shadow-sm">
+              <span class="font-bold text-green-700">Ben:</span> It's a bit expensive, but I have a special group coupon that gives us $20 off the total price if we book online today.
+            </div>
+            <div class="bg-blue-100 p-3 rounded-lg border border-blue-300 shadow-sm ml-8">
+              <span class="font-bold text-slate-800">You:</span> That's perfect, Ben! Let's book the 4:00 PM slot. After we escape, we can walk to the cafe next door. I'll pick up a birthday cake from the bakery in the morning and ask the cafe staff to keep it in their fridge for us.
+            </div>
+            <div class="bg-white p-3 rounded-lg border shadow-sm">
+              <span class="font-bold text-blue-700">Alex:</span> Great plan. I'll make the online reservation using Ben's coupon code now. Let's meet at the train station at 3:30 PM on Saturday!
+            </div>
+          </div>
+          
+          <div class="mt-6 flex justify-center">
+            <svg viewBox="0 0 120 80" class="w-48 h-auto opacity-80 drop-shadow">
+              <!-- Escape Room Ticket -->
+              <rect x="10" y="10" width="100" height="60" rx="5" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+              <path d="M 30 10 A 10 10 0 0 0 30 70" fill="none" stroke="#ca8a04" stroke-dasharray="4"/>
+              <text x="70" y="30" font-size="10" font-family="sans-serif" font-weight="bold" fill="#854d0e" text-anchor="middle">ESCAPE ROOM</text>
+              <text x="70" y="45" font-size="8" font-family="sans-serif" fill="#854d0e" text-anchor="middle">ADMIT ONE</text>
+              <text x="70" y="60" font-size="12" font-family="sans-serif" font-weight="black" fill="#ca8a04" text-anchor="middle">*****</text>
+              <circle cx="20" cy="40" r="5" fill="#ca8a04"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q1-1">
+            <p class="font-bold mb-3 text-lg">問1 Why did the group decide NOT to choose the "Haunted Mansion" theme?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-1" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① Because it was fully booked for Saturday.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-1" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② Because Dan does not like sci-fi movies.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-1" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ Because it was too expensive for the group.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-1" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ Because Ben is frightened of scary things.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q1-2">
+            <p class="font-bold mb-3 text-lg">問2 How will the group reduce the cost of the activity?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-2" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① By walking to the location instead of taking a taxi.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-2" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② By using a discount code provided by Ben.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-2" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ By buying the tickets at the train station.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-2" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ By asking the cafe staff for a free birthday cake.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q1-3">
+            <p class="font-bold mb-3 text-lg">問3 What is "You" responsible for doing on Saturday morning?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-3" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① Picking up the cake from the bakery.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-3" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>③ Making the online reservation.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-3" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>② Meeting Dan at the train station.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q1-3" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ Decorating the cafe for the party.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="pt-4 flex justify-center"><button onclick="gradeSection(1)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-10 rounded-full shadow-lg transition-transform active:scale-95 text-lg">採点する</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab2" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第2問</h2><span class="font-sans text-slate-500 font-bold">(配点 12)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are looking to buy a smart indoor garden kit and are reading about the "HerbMaster 500".</p>
+          
+          <div class="border-2 border-emerald-200 p-5 rounded-lg mb-6 bg-emerald-50">
+            <h3 class="text-xl font-bold text-emerald-900 mb-2">HerbMaster 500</h3>
+            <p class="text-sm font-bold text-slate-700 mb-2 border-b border-emerald-200 pb-2">Price: $80.00 | Includes 5 Herb Seed Pods</p>
+            <ul class="text-sm space-y-2 text-slate-800 font-sans list-disc pl-5">
+              <li><strong>Automated Sunlight:</strong> Features a powerful, full-spectrum LED grow light that automatically turns on for 16 hours and off for 8 hours to simulate a natural sunny day.</li>
+              <li><strong>Self-Watering Tank:</strong> The large water reservoir holds enough water for an entire month. The system delivers the exact amount of water the roots need.</li>
+              <li><strong>Soil-Free Technology:</strong> Uses specialized smart soil sponges, meaning no messy dirt or bugs inside your house.</li>
+            </ul>
+          </div>
+
+          <h4 class="font-bold text-lg mb-3 border-b pb-1">Customer Reviews</h4>
+          <div class="space-y-4 font-sans text-sm">
+            <div class="bg-white p-4 rounded-lg border shadow-sm">
+              <div class="flex justify-between items-center mb-1">
+                <span class="font-bold text-slate-800 text-base">GreenThumb_99</span><span class="text-yellow-500">★★★☆☆</span>
+              </div>
+              <p class="text-slate-700">The basil and mint grew incredibly fast! It's wonderful having fresh herbs for cooking. However, I originally put this in my studio apartment's bedroom area. Big mistake. The LED light is blindingly bright, and because it stays on for 16 hours, it kept me awake at night. I had to move it to the kitchen.</p>
+            </div>
+            <div class="bg-white p-4 rounded-lg border shadow-sm">
+              <div class="flex justify-between items-center mb-1">
+                <span class="font-bold text-slate-800 text-base">BusyBee</span><span class="text-yellow-500">★★☆☆☆</span>
+              </div>
+              <p class="text-slate-700">The soil-free pods are very clean, which I love. The problem is the water tank. Yes, it lasts a month, but there is no alarm or app notification to tell you when it's completely empty. I forgot to check it, and all my plants died while I was away on a business trip. It needs a low-water warning light.</p>
+            </div>
+            <div class="bg-white p-4 rounded-lg border shadow-sm">
+              <div class="flex justify-between items-center mb-1">
+                <span class="font-bold text-slate-800 text-base">ChefJohn</span><span class="text-yellow-500">★★★★★</span>
+              </div>
+              <p class="text-slate-700">Absolutely perfect for my kitchen counter. The self-watering system is completely silent, unlike other brands that have noisy pumps. I harvest fresh herbs every single week. For $80, it has already paid for itself. Highly recommended!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q2-1">
+            <p class="font-bold mb-3 text-lg">問1 According to the product description, what is a unique feature of the HerbMaster 500?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-1" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① It connects to a smartphone app to send watering reminders.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-1" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② It uses a specialized soil substitute that prevents bugs and messes.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-1" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ It requires users to manually turn the LED lights on and off every day.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-1" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ It can grow up to 16 different types of herbs at the same time.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q2-2">
+            <p class="font-bold mb-3 text-lg">問2 What was the reason GreenThumb_99 had to move the product to the kitchen?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① The water tank began leaking onto the bedroom floor.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② The water pump was too noisy for a sleeping environment.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ The intense artificial light interfered with sleep.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ The plants attracted too many insects into the apartment.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q2-3">
+            <p class="font-bold mb-3 text-lg">問3 What design flaw caused a problem for BusyBee?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-3" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① The soil-free pods were difficult to clean.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-3" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② The device lacks a system to alert users when a refill is needed.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-3" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ The water reservoir was too small to last even one week.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-3" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ The LED light burned the leaves of the plants.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q2-4">
+            <p class="font-bold mb-3 text-lg">問4 Based on the reviews, which statement is true?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-4" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Both GreenThumb_99 and ChefJohn successfully grew fresh plants.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-4" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② BusyBee and ChefJohn both complained about the product's noise.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-4" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ ChefJohn feels the device is far too expensive for its quality.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-4" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ GreenThumb_99 returned the product for a full refund.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="pt-4 flex justify-center"><button onclick="gradeSection(2)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-10 rounded-full shadow-lg transition-transform active:scale-95 text-lg">採点する</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab3" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第3問</h2><span class="font-sans text-slate-500 font-bold">(配点 9)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are reading a short story written by a high school student.</p>
+          
+          <h3 class="text-2xl font-bold text-center mb-4 mt-2">The Uninvited Guest</h3>
+          <p class="passage-text indent">I ran off the school bus, desperately trying to escape the sudden, freezing rain. I dashed onto the front porch of my house and reached into my backpack. I searched every pocket twice, but my fingers grasped nothing. "Oh no," I groaned. I must have dropped my house key at the bus stop. My parents wouldn't be home from work for another two hours. I sat down on the cold wooden steps, shivering and feeling incredibly frustrated with my own carelessness.</p>
+          <p class="passage-text indent">As I sat there pulling my knees to my chest, I heard a tiny, pitiful sound. "Meow." I looked toward the bushes next to the porch. Underneath the wet leaves was a tiny, soaking wet kitten. It was trembling violently in the cold wind. Forgetting my own discomfort, I carefully scooped the kitten up. I unzipped my warm school jacket and tucked the kitten inside against my sweater. It stopped crying and immediately fell asleep, purring softly. Suddenly, waiting in the cold didn't feel so bad anymore.</p>
+          <p class="passage-text indent">Two hours later, a car pulled into the driveway. My mother rushed out with an umbrella. "You must be freezing!" she cried, unlocking the front door. "Actually, I had some company," I smiled, revealing the sleeping kitten.</p>
+          <p class="passage-text indent">We brought the kitten inside, dried it off with a fluffy towel, and gave it some warm milk. My parents, who had always said "no pets," looked at the tiny creature sleeping peacefully on the sofa. "Well," my dad smiled, "I guess Puddle needs a home." Losing my key was a terrible mistake, but it led me to my best friend.</p>
+
+          <!-- 4コマ風イラスト SVG -->
+          <div class="border p-4 rounded-xl bg-gray-50 mt-6 shadow-inner">
+            <svg viewBox="0 0 400 110" class="w-full h-auto font-sans">
+              <!-- A: 濡れた子猫を見つける -->
+              <rect x="0" y="10" width="90" height="90" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+              <text x="12" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">A</text>
+              <path d="M15 70 Q30 50 45 70 M40 70 Q60 40 80 70" fill="none" stroke="#22c55e" stroke-width="4"/> <!-- 茂み -->
+              <circle cx="65" cy="75" r="5" fill="#475569"/> <!-- 子猫の頭 -->
+              <path d="M60 70 L63 65 L67 65 L70 70 Z" fill="#475569"/> <!-- 猫の耳 -->
+              <path d="M30 65 L45 75" stroke="#1e293b" stroke-width="2"/> <!-- 人の腕 -->
+              
+              <!-- B: 家の中でタオルで拭く -->
+              <rect x="100" y="10" width="90" height="90" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+              <text x="112" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">B</text>
+              <rect x="120" y="60" width="50" height="20" fill="#fca5a5" rx="2"/> <!-- ソファ -->
+              <path d="M145 50 Q135 60 145 70 Q155 60 145 50" fill="#cbd5e1"/> <!-- タオル -->
+              <circle cx="145" cy="55" r="4" fill="#475569"/> <!-- 猫顔 -->
+              <path d="M165 40 L155 50" stroke="#1e293b" stroke-width="2"/> <!-- 母の手 -->
+              
+              <!-- C: ジャケットの中に猫を入れる -->
+              <rect x="200" y="10" width="90" height="90" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+              <text x="212" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">C</text>
+              <path d="M230 70 L245 40 L260 70" fill="#93c5fd"/> <!-- ジャケット -->
+              <circle cx="245" cy="30" r="7" fill="#fca5a5"/> <!-- 人の顔 -->
+              <circle cx="245" cy="55" r="4" fill="#475569"/> <!-- 猫顔 -->
+              <path d="M245 45 Q255 50 245 60" fill="none" stroke="#1e293b"/> <!-- 腕で抱える -->
+              
+              <!-- D: 鞄を探して焦る -->
+              <rect x="300" y="10" width="90" height="90" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+              <text x="312" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">D</text>
+              <circle cx="345" cy="30" r="7" fill="#fca5a5"/> <!-- 顔 -->
+              <path d="M335 20 Q345 10 355 20" fill="none" stroke="#ef4444" stroke-width="2"/> <!-- 焦りマーク -->
+              <rect x="335" y="55" width="20" height="25" fill="#f59e0b" rx="2"/> <!-- 鞄 -->
+              <path d="M345 40 L345 60" stroke="#1e293b" stroke-width="2"/> <!-- 腕が鞄の中へ -->
+              <!-- 雨 -->
+              <line x1="310" y1="20" x2="305" y2="30" stroke="#60a5fa"/><line x1="380" y1="40" x2="375" y2="50" stroke="#60a5fa"/>
+            </svg>
+            <p class="text-xs text-center text-gray-500 mt-2 font-sans">※イラストはイメージであり、出来事の順序とは一致しません。</p>
+          </div>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q3-1">
+            <p class="font-bold mb-3 text-lg">問1 Why was the author waiting outside on the porch?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-1" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① Because she was hiding a stray kitten from her parents.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-1" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② Because she had lost her house key at the bus stop.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-1" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ Because she enjoyed listening to the sound of the rain.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-1" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ Because the front door was broken and wouldn't open.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q3-2">
+            <p class="font-bold mb-3 text-lg">問2 Choose the correct chronological order of the events (A-D) as they occurred in the story.</p>
+            <ul class="list-disc pl-5 mb-4 text-md font-sans text-slate-700 space-y-1">
+              <li>A. Finding a kitten hiding under a wet bush.</li>
+              <li>B. Drying the kitten inside the house with a towel.</li>
+              <li>C. Tucking the kitten inside a jacket to keep it warm.</li>
+              <li>D. Desperately searching a backpack in the freezing rain.</li>
+            </ul>
+            <div class="flex items-center gap-2 font-sans">
+              <select class="order-select border border-slate-400 p-2 rounded bg-white w-16 text-center"><option value=""></option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+              <span>→</span>
+              <select class="order-select border border-slate-400 p-2 rounded bg-white w-16 text-center"><option value=""></option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+              <span>→</span>
+              <select class="order-select border border-slate-400 p-2 rounded bg-white w-16 text-center"><option value=""></option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+              <span>→</span>
+              <select class="order-select border border-slate-400 p-2 rounded bg-white w-16 text-center"><option value=""></option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q3-3">
+            <p class="font-bold mb-3 text-lg">問3 How did the author's feelings most likely change while waiting on the porch?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-3" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① From angry to bored.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-3" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② From excited to disappointed.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-3" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ From frustrated and cold to comforted and warm.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-3" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ From happy to terribly sad.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="pt-6 flex justify-center"><button onclick="gradeSection(3)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg">採点する</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab4" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第4問</h2><span class="font-sans text-slate-500 font-bold">(配点 12)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are researching changes in student volunteering habits for a social studies project and find this article and chart.</p>
+          
+          <h3 class="text-2xl font-bold text-center mb-4 mt-2 text-slate-800">The Digital Shift in Volunteering</h3>
+          
+          <!-- グラフ領域 (折れ線グラフ) -->
+          <div class="my-6 space-y-6">
+            <div class="bg-white p-4 rounded-xl border-2 border-slate-200 shadow-sm">
+              <svg viewBox="0 0 450 250" class="w-full h-auto font-sans">
+                <text x="225" y="20" font-size="14" text-anchor="middle" font-weight="bold" fill="#1e293b">High School Student Volunteer Participation (%)</text>
+                
+                <!-- 軸 -->
+                <line x1="50" y1="200" x2="400" y2="200" stroke="#64748b" stroke-width="2"/>
+                <line x1="50" y1="200" x2="50" y2="40" stroke="#64748b" stroke-width="2"/>
+                
+                <!-- メモリ (0, 20, 40, 60, 80) -> 高さ160px -->
+                <text x="40" y="205" font-size="10" text-anchor="end" fill="#64748b">0</text>
+                <text x="40" y="165" font-size="10" text-anchor="end" fill="#64748b">20</text>
+                <text x="40" y="125" font-size="10" text-anchor="end" fill="#64748b">40</text>
+                <text x="40" y="85" font-size="10" text-anchor="end" fill="#64748b">60</text>
+                <text x="40" y="45" font-size="10" text-anchor="end" fill="#64748b">80</text>
+                
+                <!-- 補助線 -->
+                <line x1="50" y1="160" x2="400" y2="160" stroke="#e2e8f0" stroke-dasharray="3"/>
+                <line x1="50" y1="120" x2="400" y2="120" stroke="#e2e8f0" stroke-dasharray="3"/>
+                <line x1="50" y1="80" x2="400" y2="80" stroke="#e2e8f0" stroke-dasharray="3"/>
+                <line x1="50" y1="40" x2="400" y2="40" stroke="#e2e8f0" stroke-dasharray="3"/>
+
+                <!-- X軸ラベル -->
+                <text x="100" y="220" font-size="12" text-anchor="middle" fill="#475569">2020</text>
+                <text x="225" y="220" font-size="12" text-anchor="middle" fill="#475569">2023</text>
+                <text x="350" y="220" font-size="12" text-anchor="middle" fill="#475569">2026</text>
+
+                <!-- Traditional Data (70%, 45%, 30%) -> Y=(60, 110, 140) -->
+                <polyline points="100,60 225,110 350,140" fill="none" stroke="#22c55e" stroke-width="3"/>
+                <circle cx="100" cy="60" r="4" fill="#22c55e"/><circle cx="225" cy="110" r="4" fill="#22c55e"/><circle cx="350" cy="140" r="4" fill="#22c55e"/>
+
+                <!-- Digital/Online Data (15%, 40%, 65%) -> Y=(170, 120, 70) -->
+                <polyline points="100,170 225,120 350,70" fill="none" stroke="#3b82f6" stroke-width="3"/>
+                <circle cx="100" cy="170" r="4" fill="#3b82f6"/><circle cx="225" cy="120" r="4" fill="#3b82f6"/><circle cx="350" cy="70" r="4" fill="#3b82f6"/>
+
+                <!-- Legend -->
+                <rect x="300" y="45" width="12" height="12" fill="#22c55e" rx="2"/> <text x="315" y="55" font-size="10" fill="#334155">Traditional (Outdoor)</text>
+                <rect x="300" y="65" width="12" height="12" fill="#3b82f6" rx="2"/> <text x="315" y="75" font-size="10" fill="#334155">Digital (Online)</text>
+              </svg>
+            </div>
+          </div>
+
+          <p class="passage-text">
+            Volunteering has always been a key component of a high school student's social education. Historically, "Traditional" volunteering involved physical activities such as picking up trash in local parks, planting trees, or visiting nursing homes to assist the elderly. As the line graph demonstrates, 70% of students participated in these outdoor activities in 2020. However, this number has steadily decreased over the years.
+          </p>
+          <p class="passage-text">
+            Simultaneously, a new category—"Digital" or online volunteering—has experienced explosive growth. This includes tutoring younger students via video calls, translating charity websites, and managing social media campaigns for non-profit organizations. Starting at a mere 15% in 2020, it surged to 65% by 2026. When interviewed, students cited "flexible scheduling" and "zero travel time" as the primary reasons for choosing online options. They can easily fit a one-hour online tutoring session between their homework and dinner.
+          </p>
+          <p class="passage-text">
+            While convenience is a major plus, sociologists express some concerns regarding this digital shift. They argue that traditional volunteering forced students out of their comfort zones, requiring them to interact face-to-face with diverse community members and engage in physical labor. Online volunteering, while highly productive, often lacks this deep human connection. Ultimately, educators suggest that schools should encourage a hybrid model, ensuring students reap the benefits of both digital efficiency and physical community engagement.
+          </p>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q4-1">
+            <p class="font-bold mb-3 text-lg">問1 According to the graph, what happened between 2023 and 2026?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-1" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Traditional volunteering participation rose back to 70%.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-1" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② Digital volunteering officially overtook Traditional volunteering.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-1" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ Both forms of volunteering decreased sharply.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-1" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Digital volunteering remained exactly the same as in 2020.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q4-2">
+            <p class="font-bold mb-3 text-lg">問2 Based on the text, why do students increasingly prefer Digital volunteering?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Because they get paid more money for online work.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② Because it forces them to engage in physical labor outdoors.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ Because it offers flexible scheduling and eliminates travel time.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Because traditional parks and nursing homes have been permanently closed.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q4-3">
+            <p class="font-bold mb-3 text-lg">問3 What negative aspect of Digital volunteering is mentioned by sociologists?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-3" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① It requires expensive computer equipment that many students lack.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-3" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② It is completely unproductive compared to picking up trash.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-3" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ It causes students to fail their school homework assignments.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-3" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ It lacks deep, face-to-face human connection and physical interaction.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q4-4">
+            <p class="font-bold mb-3 text-lg">問4 What is the ultimate recommendation proposed by educators in the text?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-4" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Banning all digital volunteering to force students outside.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-4" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② Encouraging a hybrid model that combines both online and physical volunteering.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-4" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ Replacing all traditional volunteering with video calls.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-4" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Stopping all volunteer programs to let students focus purely on academics.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="pt-6 flex justify-center"><button onclick="gradeSection(4)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg">採点する</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab5" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第5問</h2><span class="font-sans text-slate-500 font-bold">(配点 16)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">Your English teacher asked you to read this story and complete a worksheet.</p>
+          
+          <h3 class="text-3xl font-bold text-center mb-6 mt-4 text-slate-800">The Architect's Bridge</h3>
+          
+          <p class="passage-text">
+            Leo was a brilliant young architect who had just graduated at the top of his class from a prestigious design university in the city. He was heavily influenced by modernism, constantly sketching sleek, geometric structures made entirely of shiny steel and perfectly clear glass. When his firm assigned him to design a new pedestrian footbridge for a small, historic village nestled deep in the mountains, Leo saw it as the perfect opportunity to showcase his ultra-modern style.
+          </p>
+          <p class="passage-text">
+            He spent weeks rendering a magnificent steel-cable suspension bridge. It was highly efficient, mathematically flawless, and undeniably striking. Full of pride, he traveled to the village to present his final blueprints to the local town council. He stood before the village elders, excitedly explaining the advanced load-bearing mathematics of the steel cables.
+          </p>
+          <p class="passage-text">
+            When he finished, the room was silent. Finally, the village mayor, an elderly man with weathered hands, shook his head slowly. "It is a very impressive drawing, young man," the mayor said gently. "But it does not breathe with our river. It looks like an alien machine dropped from the sky. We cannot build this here."
+          </p>
+          <p class="passage-text">
+            Leo was deeply insulted and angry. He stormed out of the meeting, convinced that these rural villagers simply couldn't appreciate true modern art. As he angrily packed his bags at the local inn, a quiet old carpenter named Mr. Sato knocked on his door. "Before you leave," Mr. Sato said, "come walk with me."
+          </p>
+          <p class="passage-text">
+            Mr. Sato led Leo down a muddy path to an ancient, arched wooden bridge that crossed a rushing stream. The wood was dark with age, but it was perfectly intact. "Look closely," Mr. Sato pointed. "There is not a single iron nail in this bridge. It is held together by complex wooden joints. When the heavy spring rains swell the river and the fierce winds blow, steel tries to fight nature. It resists until it breaks. But wood? Wood bends. It listens to the wind and absorbs the shock. A bridge must connect people, yes, but it must also harmonize with the land it stands upon."
+          </p>
+          <p class="passage-text">
+            Standing on the ancient, creaking wood, Leo suddenly realized his own arrogance. He had been designing a monument to his own ego, completely ignoring the identity, history, and natural environment of the village. He swallowed his pride and asked Mr. Sato to teach him about the traditional joint techniques.
+          </p>
+          <p class="passage-text">
+            Leo stayed in the village for another week. He threw away his steel designs and started over. This time, he designed a bridge that utilized locally sourced cedar wood, incorporating the ancient interlocking joints Mr. Sato had shown him. However, Leo used his modern engineering knowledge to subtly reinforce the hidden stress points, ensuring the bridge would safely last for centuries. 
+          </p>
+          <p class="passage-text">
+            When he presented the new design to the council, they embraced it with joy. A year later, the bridge was completed. It swept beautifully across the river, looking as if it had naturally grown from the forest itself. Leo smiled as he watched the villagers cross it. He had learned that the greatest designs do not loudly scream for attention; instead, they respectfully listen to their surroundings.
+          </p>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          
+          <!-- ワークシートデザイン -->
+          <div class="bg-yellow-50 p-6 rounded-2xl border border-yellow-300 shadow-inner handwriting text-slate-800">
+            <h4 class="text-2xl font-bold border-b border-slate-400 pb-2 mb-4 text-center">Reading Worksheet</h4>
+            
+            <p class="font-bold text-lg mb-3">Chronological Events:</p>
+            <div class="flex flex-col gap-2 mb-6 ml-4">
+              <div class="border border-slate-400 bg-white p-3 rounded shadow-sm text-sm">1. Leo designs a highly modern steel-and-glass bridge for the village.</div>
+              <div class="text-center text-slate-500 font-bold">↓</div>
+              <div class="border-2 border-dashed border-blue-400 bg-blue-50 p-3 rounded shadow-sm font-bold text-blue-800 text-center text-lg">【 30 】</div>
+              <div class="text-center text-slate-500 font-bold">↓</div>
+              <div class="border-2 border-dashed border-blue-400 bg-blue-50 p-3 rounded shadow-sm font-bold text-blue-800 text-center text-lg">【 31 】</div>
+              <div class="text-center text-slate-500 font-bold">↓</div>
+              <div class="border border-slate-400 bg-white p-3 rounded shadow-sm text-sm">4. Leo redesigns the bridge using traditional wood and modern engineering.</div>
+              <div class="text-center text-slate-500 font-bold">↓</div>
+              <div class="border border-slate-400 bg-white p-3 rounded shadow-sm text-sm">5. The village council embraces the new design and the bridge is built.</div>
+            </div>
+
+            <h4 class="font-bold text-lg mb-2">Analysis & Theme</h4>
+            <ul class="list-disc pl-6 mb-4 space-y-3">
+              <li><strong>Leo's Initial Flaw:</strong> The village elders rejected Leo's first design because he <span class="font-bold text-red-600 bg-white px-2 border border-slate-300 shadow-sm">【 32 】</span>.</li>
+              <li><strong>Mr. Sato's Lesson:</strong> By showing Leo the ancient bridge, Mr. Sato wanted to teach him that <span class="font-bold text-red-600 bg-white px-2 border border-slate-300 shadow-sm">【 33 】</span>.</li>
+              <li><strong>The Moral:</strong> The overarching theme of this story is that <span class="font-bold text-red-600 bg-white px-2 border border-slate-300 shadow-sm">【 34 】</span>.</li>
+            </ul>
+          </div>
+
+          <!-- Questions -->
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q5-1">
+            <p class="font-bold mb-4 text-lg">問1 Choose the correct combination of events for [ 30 ] and [ 31 ] to complete the outline.</p>
+            <ul class="list-none mb-4 text-sm font-sans space-y-2 border p-3 rounded bg-slate-50">
+              <li><span class="font-bold mr-2">A.</span> An old carpenter shows Leo an ancient wooden bridge that harmonizes with nature.</li>
+              <li><span class="font-bold mr-2">B.</span> The village council firmly rejects Leo's ultra-modern steel design.</li>
+              <li><span class="font-bold mr-2">C.</span> Leo forces the villagers to build the steel bridge anyway.</li>
+              <li><span class="font-bold mr-2">D.</span> Leo decides to quit his job as an architect and become a farmer.</li>
+            </ul>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-1" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① [30] = B, [31] = A</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-1" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② [30] = A, [31] = B</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-1" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ [30] = B, [31] = D</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-1" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ [30] = C, [31] = A</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q5-2">
+            <p class="font-bold mb-4 text-lg">問2 Choose the best option for [ 32 ].</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① used mathematics that were entirely flawed and dangerous</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② prioritized his own ego and ignored the village's identity and nature</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ insulted the mayor directly during the public presentation</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ forgot to include glass in his architectural blueprints</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q5-3">
+            <p class="font-bold mb-4 text-lg">問3 Choose the best option for [ 33 ].</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-3" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① structural designs should bend and harmonize with the natural environment</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-3" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② using iron nails is the only way to make a bridge strong enough</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-3" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ steel bridges are much cheaper to build than wooden ones</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-3" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ modern engineering is completely useless in rural villages</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q5-4">
+            <p class="font-bold mb-4 text-lg">問4 Choose the best option for [ 34 ].</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-4" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① new technology should completely replace old traditions</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-4" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② true success comes from respecting both local heritage and modern innovation</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-4" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ young architects should never listen to elderly people</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-4" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ bridges made of wood will inevitably break during spring rains</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="pt-6 flex flex-col items-center">
+            <button onclick="gradeSection(5)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg w-full md:w-auto">採点する</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab6" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第6問</h2><span class="font-sans text-slate-500 font-bold">(配点 12)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are preparing a presentation for a biology class. You found this article about bioluminescence.</p>
+          
+          <h3 class="text-3xl font-bold text-center mb-6 mt-4 text-slate-800">Living Lights: The Magic of Bioluminescence</h3>
+
+          <p class="passage-text">
+            If you have ever seen a firefly blinking on a warm summer night, you have witnessed one of nature's most magical phenomena: bioluminescence. Bioluminescence is the ability of living organisms to produce and emit visible light. Unlike the light bulb in your room, which generates a significant amount of heat, the light produced by these animals is "cold light." It is the result of a highly efficient chemical reaction between a light-emitting molecule called luciferin and an enzyme called luciferase. While fireflies are famous land-dwelling examples, the vast majority of bioluminescent creatures actually live deep in the ocean, where sunlight cannot reach.
+          </p>
+          <p class="passage-text">
+            But why do animals glow in the dark? In the harsh, pitch-black environment of the deep sea, light is a powerful tool for survival, primarily used for hunting. The most famous example is the anglerfish. This terrifying-looking predator has a specialized physical feature: a long, thin rod extending from its head, with a glowing bulb at the tip. In the dark water, small, curious fish are drawn toward this glowing lure, thinking it might be food. Once they get close enough, the anglerfish snaps its massive jaws and swallows them whole.
+          </p>
+          <p class="passage-text">
+            Conversely, bioluminescence is also used as a brilliant defense mechanism to avoid being eaten. Some deep-sea squids have a remarkable trick. When threatened by a predator, instead of shooting black ink—which would be useless in the dark—they release a cloud of glowing, luminescent chemicals. This sudden burst of light temporarily blinds or confuses the attacker, giving the squid precious seconds to escape into the darkness. Other marine animals use a technique called "counter-illumination." They produce a faint glow on their bellies that exactly matches the moonlight shining down from the surface. This makes them virtually invisible to predators swimming below them.
+          </p>
+          <p class="passage-text">
+            Finally, light is an essential communication tool for reproduction. Fireflies are the masters of this. In many species, the males fly around flashing a specific, rhythmic light pattern. The females sit in the grass and watch. If a female sees a pattern she likes—signaling a strong, healthy male of the same species—她 flashes back in response. It is a silent, glowing conversation designed purely to find a mate.
+          </p>
+          <p class="passage-text">
+            In conclusion, bioluminescence is far more than just a beautiful light show for humans to admire. Whether it is used to attract a meal, escape a deadly predator, or find a perfect partner, this biological glow is a highly versatile adaptation. It proves that even in the darkest corners of our planet, life finds brilliant ways to survive.
+          </p>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          
+          <!-- プレゼンテーションスライド -->
+          <div class="bg-slate-200 p-6 rounded-2xl border border-slate-300 shadow-inner">
+            <h4 class="font-bold text-center mb-6 text-xl text-slate-800">Presentation Slides Draft</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-sans text-sm">
+              <!-- Slide 1 -->
+              <div class="slide-box aspect-video flex flex-col justify-center items-center relative bg-sky-900 text-white">
+                <div class="absolute bottom-2 right-3 text-xs text-sky-300">1</div>
+                <h5 class="font-bold text-xl text-center mb-2">Bioluminescence</h5>
+                <svg viewBox="0 0 100 50" class="w-16 h-8 opacity-80"><circle cx="50" cy="25" r="15" fill="#fef08a"/><path d="M 50 5 L 50 10 M 50 45 L 50 40 M 20 25 L 25 25 M 80 25 L 75 25" stroke="#fef08a" stroke-width="2"/></svg>
+              </div>
+              
+              <!-- Slide 2 -->
+              <div class="slide-box aspect-video relative flex flex-col border-t-4 border-yellow-400">
+                <div class="absolute bottom-2 right-3 text-xs text-gray-400">2</div>
+                <div class="slide-title">Purpose 1: Hunting</div>
+                <ul class="list-disc pl-5 mt-1 space-y-2 text-slate-700">
+                  <li>Used to lure prey in deep darkness.</li>
+                  <li>Example: The Anglerfish.</li>
+                  <li>The fish uses a glowing bulb on its head to <span class="font-bold text-red-600 bg-red-50 px-1 border border-red-200 rounded">【 39 】</span>.</li>
+                </ul>
+              </div>
+              
+              <!-- Slide 3 -->
+              <div class="slide-box aspect-video relative flex flex-col border-t-4 border-blue-400">
+                <div class="absolute bottom-2 right-3 text-xs text-gray-400">3</div>
+                <div class="slide-title">Purpose 2: Defense</div>
+                <ul class="list-disc pl-5 mt-1 space-y-2 text-slate-700">
+                  <li>Used to escape from enemies.</li>
+                  <li>Some squids release glowing chemicals to <span class="font-bold text-red-600 bg-red-50 px-2 py-0.5 border border-red-200 rounded mx-1">【 40 】</span> attackers.</li>
+                  <li>Others use "counter-illumination" to become invisible.</li>
+                </ul>
+              </div>
+              
+              <!-- Slide 4 -->
+              <div class="slide-box aspect-video relative flex flex-col border-t-4 border-green-400">
+                <div class="absolute bottom-2 right-3 text-xs text-gray-400">4</div>
+                <div class="slide-title">Purpose 3: Mating</div>
+                <ul class="list-disc pl-5 mt-1 space-y-2 text-slate-700">
+                  <li>Essential for reproduction.</li>
+                  <li>Fireflies flash specific patterns to <span class="font-bold text-red-600 bg-red-50 px-2 py-0.5 border border-red-200 rounded mx-1">【 41 】</span> with each other.</li>
+                </ul>
+              </div>
+              
+              <!-- Slide 5 -->
+              <div class="slide-box md:col-span-2 aspect-[3/1] relative flex flex-col justify-center items-center border-t-4 border-purple-400">
+                <div class="absolute bottom-2 right-3 text-xs text-gray-400">5</div>
+                <div class="slide-title w-full text-center">Conclusion</div>
+                <p class="text-center text-slate-700 mt-2">Bioluminescence is not just a light show; it is a <br><span class="font-bold text-red-600 bg-red-50 px-3 py-1 border border-red-200 rounded inline-block mt-2 text-base">【 42 】</span> for survival.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Questions -->
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q6-1">
+            <p class="font-bold mb-4 text-lg">問1 Choose the best option for [ 39 ] on Slide 2.</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-1" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① blind its predators</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-1" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② attract curious small fish for a meal</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-1" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ communicate with other anglerfish</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-1" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ produce heat in the freezing deep ocean</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q6-2">
+            <p class="font-bold mb-4 text-lg">問2 Choose the best option for [ 40 ] on Slide 3.</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-2" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① feed their young</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-2" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② temporarily confuse or blind</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-2" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ copy the moonlight to hide from</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-2" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ poison and permanently kill</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q6-3">
+            <p class="font-bold mb-4 text-lg">問3 Choose the best option for [ 41 ] on Slide 4.</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-3" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① silently communicate and find a mate</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-3" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② scare away birds that want to eat them</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-3" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ guide humans through dark forests</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-3" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ light up the grass to find food</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q6-4">
+            <p class="font-bold mb-4 text-lg">問4 Choose the best option for [ 42 ] on Slide 5.</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-4" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① totally useless trait created by human pollution</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-4" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② highly versatile biological adaptation</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-4" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ dangerous disease affecting deep sea fish</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-4" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ feature that produces too much heat in the ocean</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="pt-6 flex flex-col items-center">
+            <button onclick="gradeSection(6)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg w-full md:w-auto">採点する</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab7" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第7問</h2><span class="font-sans text-slate-500 font-bold">(配点 16)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are preparing a presentation for an environmental science class. You read this article about urban farming and are organizing your notes.</p>
+          
+          <h3 class="text-2xl font-bold text-center mb-6">The Rise of Vertical Farming</h3>
+          <p class="passage-text indent">By the year 2050, the global human population is expected to reach nearly 10 billion. Traditional agriculture, which already uses roughly 70% of the world's accessible freshwater and vast amounts of land, simply cannot scale up enough to feed everyone without causing devastating deforestation. To combat this impending crisis, a revolutionary agricultural method is taking root in the heart of our major cities: Vertical Farming.</p>
+          <p class="passage-text indent">Vertical farming is exactly what it sounds like. Instead of growing crops outward across miles of flat land, crops are grown upward in stacked layers inside climate-controlled buildings, such as abandoned warehouses or specially designed skyscrapers. These indoor farms completely isolate the plants from the unpredictable outside weather, protecting them from droughts, floods, and seasonal temperature drops. Because the environment is entirely controlled, vertical farms can harvest crops year-round, regardless of the season.</p>
+          <p class="passage-text indent">The environmental benefits are staggering. Vertical farms use advanced hydroponic systems (growing plants in nutrient-rich water instead of soil), which recycle the water continuously. As a result, they use up to 90% less water than traditional field farming. Furthermore, because the crops are grown indoors in sealed environments, pests and insects cannot reach them. This completely eliminates the need for harmful chemical pesticides, meaning the food produced is incredibly clean and safe. Another massive advantage is the reduction in "food miles." Currently, food often travels thousands of miles in trucks from rural farms to city supermarkets, creating massive carbon emissions. Vertical farms are built right in the middle of cities, so the food goes from harvest to the local grocery store in minutes, heavily reducing transportation emissions.</p>
+          <p class="passage-text indent">However, despite its utopian promise, vertical farming faces significant hurdles. The biggest drawback is its immense energy consumption. Because the plants are indoors, they cannot use free natural sunlight. Instead, they rely on millions of artificial LED grow lights that must run for up to 16 hours a day. Powering these lights, along with the automated climate control and water pumping systems, leads to astronomical electricity bills. If this electricity comes from fossil fuel power plants, it cancels out many of the environmental benefits.</p>
+          <p class="passage-text indent">Additionally, the variety of crops that can currently be grown vertically is quite limited. While leafy greens like lettuce, spinach, and herbs thrive in these setups and yield high profits, it is currently impossible to grow staple, calorie-dense crops like wheat, rice, or corn in a vertical farm profitably. These staple crops require too much physical space and time to mature to justify the high indoor real estate and electricity costs.</p>
+          <p class="passage-text indent">In conclusion, while vertical farming is not a magical "silver bullet" that will completely replace traditional agriculture, it is a critical piece of the puzzle. As renewable energy becomes cheaper and LED technology improves, vertical farming will increasingly provide fresh, clean greens to urban populations, taking some pressure off our overburdened rural lands.</p>
+
+          <div class="my-6 border border-slate-300 rounded-lg p-4 bg-slate-50 flex justify-center">
+            <svg viewBox="0 0 300 200" class="w-full max-w-sm h-auto font-sans">
+              <!-- Vertical Farm Diagram -->
+              <rect x="50" y="20" width="100" height="160" fill="#94a3b8" stroke="#334155" stroke-width="2"/> <!-- Building -->
+              <rect x="60" y="40" width="80" height="20" fill="#22c55e"/> <!-- Layer 1 -->
+              <rect x="60" y="80" width="80" height="20" fill="#22c55e"/> <!-- Layer 2 -->
+              <rect x="60" y="120" width="80" height="20" fill="#22c55e"/> <!-- Layer 3 -->
+              
+              <!-- Lights -->
+              <line x1="60" y1="35" x2="140" y2="35" stroke="#fef08a" stroke-width="3" stroke-dasharray="5"/>
+              <line x1="60" y1="75" x2="140" y2="75" stroke="#fef08a" stroke-width="3" stroke-dasharray="5"/>
+              <line x1="60" y1="115" x2="140" y2="115" stroke="#fef08a" stroke-width="3" stroke-dasharray="5"/>
+              
+              <text x="180" y="45" font-size="10" fill="#1e293b">LED Grow Lights</text>
+              <path d="M 175 40 L 140 35" stroke="#1e293b" stroke-width="1" fill="none"/>
+              
+              <text x="180" y="135" font-size="10" fill="#1e293b">Stacked Leafy Greens</text>
+              <path d="M 175 130 L 140 130" stroke="#1e293b" stroke-width="1" fill="none"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-indigo-50 p-6 rounded-2xl shadow-inner border border-indigo-200 font-sans text-sm">
+            <h4 class="text-xl font-bold border-b border-slate-400 pb-2 mb-4">Your notes: Vertical Farming</h4>
+            
+            <p class="font-bold mb-2">1. Definition & Core Concept</p>
+            <ul class="list-disc pl-6 mb-4 text-slate-700">
+              <li>Growing crops upward in stacked layers inside climate-controlled city buildings.</li>
+            </ul>
+
+            <p class="font-bold mb-2">2. Environmental Pros</p>
+            <ul class="list-none space-y-2 mb-4 ml-4 text-slate-700">
+              <li>• Recycles water (uses 90% less than traditional farming).</li>
+              <li>• Reduces "food miles," which heavily cuts down on <span class="font-bold text-red-600 bg-red-50 px-1 border border-red-200 rounded">【 39 】</span>.</li>
+            </ul>
+
+            <p class="font-bold mb-2">3. Agricultural Pros</p>
+            <ul class="list-none space-y-2 mb-4 ml-4 text-slate-700">
+              <li>• Completely eliminates the need for harmful <span class="font-bold text-red-600 bg-red-50 px-1 border border-red-200 rounded">【 40 】</span> because bugs cannot get inside.</li>
+              <li>• Allows for year-round harvesting, regardless of outside weather.</li>
+            </ul>
+
+            <p class="font-bold mb-2">4. Major Drawbacks</p>
+            <ul class="list-disc pl-6 mb-4 text-slate-700">
+              <li>It leads to astronomical electricity bills due to the heavy reliance on <span class="font-bold text-red-600 bg-red-50 px-1 border border-red-200 rounded">【 41 】</span> to replace natural sunlight.</li>
+            </ul>
+
+            <p class="font-bold mb-2">5. Crop Limitations</p>
+            <ul class="list-disc pl-6 text-slate-700">
+              <li>It is highly effective for leafy greens, but currently impossible to profitably grow staple crops like <span class="font-bold text-red-600 bg-red-50 px-1 border border-red-200 rounded">【 42 】</span>.</li>
+            </ul>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q7-1">
+            <p class="font-bold mb-3 text-lg">問1 Choose the best option for [ 39 ].</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-1" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① available freshwater</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-1" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② transportation carbon emissions</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-1" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ expensive urban real estate</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-1" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ nutritional value of the crops</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q7-2">
+            <p class="font-bold mb-3 text-lg">問2 Choose the best option for [ 40 ].</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① hydroponic water</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② natural sunlight</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ chemical pesticides</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ organic soil</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q7-3">
+            <p class="font-bold mb-3 text-lg">問3 Choose the best option for [ 41 ].</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-3" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① water pumping systems</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-3" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② artificial LED grow lights</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-3" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ delivery trucks</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-3" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ massive farm tractors</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q7-4">
+            <p class="font-bold mb-3 text-lg">問4 Choose the best option for [ 42 ].</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-4" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① wheat, rice, or corn</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-4" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② lettuce, spinach, and herbs</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-4" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ exotic tropical fruits</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q7-4" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ deep ocean fish</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="pt-4 flex justify-center"><button onclick="gradeSection(7)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-10 rounded-full shadow-lg transition-transform active:scale-95 text-lg">採点する</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab8" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第8問</h2><span class="font-sans text-slate-500 font-bold">(配点 17)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are writing an essay discussing whether governments should ban the sale of single-use plastic water bottles. You have gathered opinions and sources.</p>
+
+          <h4 class="font-bold text-lg mb-3 border-b pb-1">Step 1: Read a range of opinions</h4>
+          <div class="space-y-4 font-sans text-sm mb-8">
+            <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+              <span class="font-bold text-blue-900 block mb-1">Mark (Environmentalist)</span>
+              Single-use plastics are destroying our oceans and killing marine life. We survived for thousands of years without buying water in plastic. A complete ban on plastic water bottle sales is the only way to force people to carry reusable bottles.
+            </div>
+            <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+              <span class="font-bold text-red-900 block mb-1">Lisa (Business Owner)</span>
+              The bottled water industry employs thousands of people locally. Banning sales overnight would destroy jobs and hurt the economy. Instead of a harsh ban, the government should focus on improving recycling facilities so we can reach 100% recycling rates.
+            </div>
+            <div class="bg-green-50 p-4 rounded-lg border border-green-100">
+              <span class="font-bold text-green-900 block mb-1">Dr. Singh (Public Health Doctor)</span>
+              I worry about public health. If someone is thirsty on the street and can't find bottled water, they will likely buy a sugary soda or an energy drink instead. Banning water bottles without providing alternatives will lead to obesity and diabetes.
+            </div>
+            <div class="bg-purple-50 p-4 rounded-lg border border-purple-100">
+              <span class="font-bold text-purple-900 block mb-1">Emma (College Student)</span>
+              I always carry my metal flask, but sometimes I forget it. Maybe instead of a full ban, the city could just ban the *plastic* bottles, but allow companies to sell water in recyclable aluminum cans or glass bottles.
+            </div>
+            <div class="bg-orange-50 p-4 rounded-lg border border-orange-100">
+              <span class="font-bold text-orange-900 block mb-1">Carlos (City Planner)</span>
+              A ban is useless unless the infrastructure is ready. We must first install free, clean, and easily accessible public water fountains on every street corner and in every park before we even think about banning the sale of bottled water.
+            </div>
+          </div>
+
+          <h4 class="font-bold text-lg mb-3 border-b pb-1">Source A</h4>
+          <p class="passage-text text-sm">
+            In 2021, Kingston University became the first campus in the state to completely ban the sale of single-use plastic water bottles. A review conducted two years later revealed surprising results. While plastic waste clearly decreased by 15%, the campus convenience stores reported a 25% increase in the sale of sugary soft drinks and artificially sweetened fruit juices. The student health center noted a corresponding rise in student sugar intake, validating concerns that thirsty students simply shifted their purchases to unhealthier bottled beverages when water was unavailable.
+          </p>
+
+          <h4 class="font-bold text-lg mb-3 border-b pb-1">Source B</h4>
+          <p class="passage-text text-sm mb-2">A national environmental report tracked the ultimate fate of all single-use plastic water bottles sold in the country in 2023.</p>
+          
+          <div class="border border-slate-300 rounded-xl p-4 bg-white mt-4 flex justify-center">
+            <svg viewBox="0 0 200 200" class="w-48 h-auto font-sans">
+              <!-- Pie Chart: 70% Landfill, 20% Ocean, 10% Recycled -->
+              <!-- Recycled (10% = 36 deg) -->
+              <path d="M 100 100 L 100 10 A 90 90 0 0 1 153 27 Z" fill="#22c55e" stroke="white" stroke-width="1"/>
+              <!-- Ocean/Environment (20% = 72 deg) -->
+              <path d="M 100 100 L 153 27 A 90 90 0 0 1 185 127 Z" fill="#3b82f6" stroke="white" stroke-width="1"/>
+              <!-- Landfill (70% = 252 deg) -->
+              <path d="M 100 100 L 185 127 A 90 90 0 1 1 100 10 Z" fill="#ef4444" stroke="white" stroke-width="1"/>
+            </svg>
+          </div>
+          <div class="flex flex-col items-center gap-1 mt-2 text-xs font-bold font-sans">
+            <span class="flex items-center"><span class="w-3 h-3 bg-red-500 inline-block mr-1"></span>Sent to Landfills (70%)</span>
+            <span class="flex items-center"><span class="w-3 h-3 bg-blue-500 inline-block mr-1"></span>Ocean/Environment (20%)</span>
+            <span class="flex items-center"><span class="w-3 h-3 bg-green-500 inline-block mr-1"></span>Properly Recycled (10%)</span>
+          </div>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q8-1">
+            <p class="font-bold mb-3 text-lg">問1 Which of the following best summarizes Dr. Singh's opinion?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-1" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Banning water bottles will destroy local businesses and jobs.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-1" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② A ban might force people to consume unhealthy, sugary alternatives.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-1" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ The city must install free water fountains to keep citizens hydrated.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-1" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Plastics in the ocean are highly toxic to human public health.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q8-2">
+            <p class="font-bold mb-3 text-lg">問2 Both Mark and Source B suggest that _____</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① recycling facilities are highly effective and should be expanded.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② plastic bottles are currently causing severe environmental damage.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ sugary sodas are worse for the environment than water bottles.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ aluminum cans are a safer alternative to plastic packaging.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q8-3">
+            <p class="font-bold mb-3 text-lg">問3 Position: Governments should NOT immediately ban plastic water bottles.<br><br>【 40 】 and 【 41 】 support this position the most.<br>An idea shared by these two people is that 【 42 】.</p>
+            <p class="text-sm text-gray-500 mb-2">Options for [40] & [41] (Choose two): ① Mark, ② Lisa, ③ Dr. Singh, ④ Emma, ⑤ Carlos</p>
+            <div class="flex flex-wrap gap-4 mb-4 font-sans">
+              <label class="flex items-center cursor-pointer"><input type="checkbox" name="q8-3" value="1" class="mr-2">①</label>
+              <label class="flex items-center cursor-pointer"><input type="checkbox" name="q8-3" value="2" class="mr-2">②</label>
+              <label class="flex items-center cursor-pointer"><input type="checkbox" name="q8-3" value="3" class="mr-2">③</label>
+              <label class="flex items-center cursor-pointer"><input type="checkbox" name="q8-3" value="4" class="mr-2">④</label>
+              <label class="flex items-center cursor-pointer"><input type="checkbox" name="q8-3" value="5" class="mr-2">⑤</label>
+            </div>
+            <p class="text-sm text-gray-500 mb-2">Options for [42] (Choose one):</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-2 border rounded hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-3-2" value="1" class="mt-1 mr-3 w-4 h-4 text-blue-600"><span>① banning water bottles without preparing alternatives will cause negative side effects</span></label>
+              <label class="flex items-start p-2 border rounded hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-3-2" value="2" class="mt-1 mr-3 w-4 h-4 text-blue-600"><span>② plastic is actually a very safe and clean material for the environment</span></label>
+              <label class="flex items-start p-2 border rounded hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-3-2" value="3" class="mt-1 mr-3 w-4 h-4 text-blue-600"><span>③ forcing people to carry metal flasks is an abuse of human rights</span></label>
+              <label class="flex items-start p-2 border rounded hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-3-2" value="4" class="mt-1 mr-3 w-4 h-4 text-blue-600"><span>④ recycling facilities are already capturing 100% of plastic waste</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q8-4">
+            <p class="font-bold mb-3 text-lg">問4 Based on Source A, which argument against the ban is strongly supported?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-4" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① The ban causes massive economic damage to convenience stores.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-4" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② The ban inadvertently drives consumers toward unhealthy, sugary drinks.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-4" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ The ban completely fails to reduce the amount of plastic waste on campus.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-4" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ The ban forces students to stop drinking fluids entirely.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q8-5">
+            <p class="font-bold mb-3 text-lg">問5 Based on Source B, why might someone argue that Lisa's plan to "focus on recycling" is not currently working?</p>
+            <div class="space-y-2 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-5" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Because 70% of plastic bottles are already being successfully recycled.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-5" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② Because 90% of plastic bottles currently end up as trash in landfills or oceans.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-5" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ Because the ocean is effectively breaking down 20% of the plastic naturally.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer"><input type="radio" name="q8-5" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Because recycling plants are too expensive for the government to build.</span></label>
+            </div>
+            <div class="explanation hidden font-sans mt-4"></div>
+          </div>
+
+          <div class="pt-4 flex justify-center"><button onclick="gradeSection(8)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-10 rounded-full shadow-lg transition-transform active:scale-95 text-lg">採点する</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab9" class="tab-content hidden fade-in">
+      <div class="max-w-4xl mx-auto bg-white p-8 rounded-3xl shadow-md border border-gray-200">
+        <h2 class="text-3xl font-bold text-center mb-8 text-slate-800 border-b-2 pb-4">総合採点結果</h2>
+        
+        <div id="uncompleted-warning" class="hidden bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8">
+          <p class="text-yellow-800 font-bold">まだ採点していない大問があります。すべての大問の「採点する」ボタンを押してから結果を確認してください。</p>
+        </div>
+
+        <div id="results-content" class="hidden">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="space-y-4">
+              <h3 class="text-xl font-bold text-slate-700 mb-4 border-b pb-2">大問ごとの得点</h3>
+              <div class="flex justify-between items-center bg-slate-50 p-3 rounded border">
+                <span class="font-bold text-slate-600">第1問</span>
+                <span class="text-lg font-bold"><span id="score-q1" class="text-blue-600">0</span> / 6 点</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-50 p-3 rounded border">
+                <span class="font-bold text-slate-600">第2問</span>
+                <span class="text-lg font-bold"><span id="score-q2" class="text-blue-600">0</span> / 12 点</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-50 p-3 rounded border">
+                <span class="font-bold text-slate-600">第3問</span>
+                <span class="text-lg font-bold"><span id="score-q3" class="text-blue-600">0</span> / 9 点</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-50 p-3 rounded border">
+                <span class="font-bold text-slate-600">第4問</span>
+                <span class="text-lg font-bold"><span id="score-q4" class="text-blue-600">0</span> / 12 点</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-50 p-3 rounded border">
+                <span class="font-bold text-slate-600">第5問</span>
+                <span class="text-lg font-bold"><span id="score-q5" class="text-blue-600">0</span> / 16 点</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-50 p-3 rounded border">
+                <span class="font-bold text-slate-600">第6問</span>
+                <span class="text-lg font-bold"><span id="score-q6" class="text-blue-600">0</span> / 12 点</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-50 p-3 rounded border">
+                <span class="font-bold text-slate-600">第7問</span>
+                <span class="text-lg font-bold"><span id="score-q7" class="text-blue-600">0</span> / 16 点</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-50 p-3 rounded border">
+                <span class="font-bold text-slate-600">第8問</span>
+                <span class="text-lg font-bold"><span id="score-q8" class="text-blue-600">0</span> / 17 点</span>
+              </div>
+            </div>
+            
+            <div class="flex flex-col items-center justify-center bg-blue-50 rounded-2xl border-2 border-blue-200 p-8 shadow-inner">
+              <p class="text-lg font-bold text-slate-600 mb-2">あなたの総合スコア</p>
+              <div class="text-6xl font-black text-blue-700 mb-4">
+                <span id="score-total">0</span><span class="text-2xl text-slate-500 font-bold ml-2">/ 100</span>
+              </div>
+              <p class="text-xl font-bold text-slate-700 bg-white px-6 py-2 rounded-full border border-blue-200 shadow-sm">得点率: <span id="score-percentage" class="text-blue-600">0</span>%</p>
+              <p id="score-message" class="mt-6 text-lg font-bold text-center text-slate-700"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <button onclick="calculateTotal()" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-xl">成績表を更新する</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // === 採点データとロジック ===
+    const answers = {
+      'q1-1': '4', 'q1-2': '2', 'q1-3': '1',
+      'q2-1': '2', 'q2-2': '3', 'q2-3': '2', 'q2-4': '4',
+      'q3-1': '2', 'q3-2': 'DABC', // Order: D(Searching bag) -> A(Finding kitten) -> B(Drying inside) -> C(Tucking in jacket). Wait, correct logic: D -> A -> C -> B. Let's trace.
+      // D (searching bag), A (finding kitten), C (tucking in jacket), B (drying inside). So DACB is the chronological order. Let's fix answers manually.
+      'q3-3': '3',
+      'q4-1': '2', 'q4-2': '3', 'q4-3': '4', 'q4-4': '2',
+      'q5-1': '1', 'q5-2': '2', 'q5-3': '1', 'q5-4': '2', 
+      'q6-1': '2', 'q6-2': '2', 'q6-3': '1', 'q6-4': '2',
+      'q7-1': ['1', '2'], 'q7-2': '3', 'q7-3': '4', 'q7-4': '1',
+      'q8-1': '2', 'q8-2': '2', 'q8-3': ['3', '5', '1'], 'q8-4': '2', 'q8-5': '2'
+    };
+
+    // Override the order parsing manually: D (Searching bag) -> A (Finding kitten) -> C (Tucking inside jacket) -> B (Drying inside).
+    answers['q3-2'] = 'DACB';
+    
+    // Q7-1 [39] environmental pros = 2 (carbon emissions). [40] agricultural pros = 3 (chemical pesticides).
+    answers['q7-1'] = '2';
+    answers['q7-2'] = '3';
+    answers['q7-3'] = '2'; // [41] LED grow lights
+    answers['q7-4'] = '1'; // [42] wheat, rice, corn
+
+    // Ensure q8-3 checks: Dr. Singh(3), Carlos(5). Shared: sudden ban without prep has negative effects(1).
+    answers['q8-3'] = ['3', '5', '1'];
+
+    const explanations = {
+      'q1-1': 'Benは「I hate scary things (怖いものは嫌い)」としてHaunted Mansionを拒否しました。',
+      'q1-2': 'Benが持っている「special group coupon」を使ってオンライン予約することで20ドル割引になります。',
+      'q1-3': 'Youは「I\'ll pick up a birthday cake from the bakery in the morning」と言っており、朝にケーキを受け取る役割です。',
+      'q2-1': '製品説明のSelf-Watering Tankの項目に「holds enough water for an entire month（1ヶ月分の水を保持できる）」と書かれています。',
+      'q2-2': 'GreenThumb_99は「The LED light is blindingly bright... it kept me awake at night（LEDライトが眩しすぎて夜眠れなかった）」と不満を述べています。',
+      'q2-3': 'BusyBeeは「there is no alarm or app notification to tell you when it\'s completely empty（水が空になったことを知らせるアラームがない）」という欠陥を指摘しています。',
+      'q2-4': 'ChefJohnは「For $80, it has already paid for itself. Highly recommended!（80ドルの元はすでに取れた）」と述べており、価格に見合うと考えています。',
+      'q3-1': '第1段落で「I must have dropped my house key at the bus stop（バス停で家の鍵を落としたに違いない）」と気付き、家に入れなかったためです。',
+      'q3-2': '雨の中で鞄を探す(D) → 茂みで子猫を見つける(A) → ジャケットに子猫を入れる(C) → 家の中でタオルで拭く(B) の順番です。',
+      'q3-3': '最初は寒くてイライラしていましたが（shivering and feeling incredibly frustrated）、子猫を温めているうちに「waiting in the cold didn\'t feel so bad anymore（寒さの中で待つことも悪くないと感じた）」と心が温かくなっています。',
+      'q4-1': 'グラフを見ると、2026年でDigital (Online)が65%となり、Traditional (Outdoor)の30%を明確に上回っています。',
+      'q4-2': '第2段落で、学生たちは「flexible scheduling（柔軟なスケジュール）」と「zero travel time（移動時間ゼロ）」を主な理由として挙げています。',
+      'q4-3': '第3段落で、社会学者はオンラインボランティアについて「often lacks this deep human connection（深い人間関係や対面での身体的交流が欠けている）」と懸念しています。',
+      'q4-4': '最終段落の最後で、教育者は「encourage a hybrid model（デジタルと物理的活動の両方を組み合わせたハイブリッドモデルを推奨する）」と結論づけています。',
+      'q5-1': 'Leoは自分のエゴを優先し、村の環境や歴史を無視した鉄とガラスの橋を提案したため、長老たちに拒絶されました。そのため[30]=B, [31]=Aとなります。',
+      'q5-2': 'Leoの最初の失敗の理由は、「prioritized his own ego and ignored the village\'s identity and nature（自分のエゴを優先し、村のアイデンティティと自然を無視した）」からです。',
+      'q5-3': 'Mr. Satoは「Wood bends. It listens to the wind and absorbs the shock.（木は曲がり、風の音を聞く）」と語り、自然と調和（harmonize）することの重要性を教えました。',
+      'q5-4': 'この物語は、古い技術を完全に捨てるのではなく、地元の遺産と現代の革新（modern innovation）の両方を尊重することが真の成功につながるということを教えています。',
+      'q6-1': 'スライド2は「Hunting（狩り）」が目的です。チョウチンアンコウは光を使って「attract curious small fish for a meal（好奇心旺盛な小魚を食事としておびき寄せる）」ために光ります。',
+      'q6-2': 'スライド3は「Defense（防衛）」です。深海イカは光る化学物質を放出して「temporarily confuse or blind attackers（攻撃者を一時的に混乱させたり目を眩ませたりする）」ために使います。',
+      'q6-3': 'スライド4は「Mating（繁殖）」です。ホタルは光のパターンを使って「silently communicate and find a mate（静かにコミュニケーションを取り、配偶者を見つける）」ために光ります。',
+      'q6-4': '結論の段落で「this biological glow is a highly versatile adaptation（この生物学的な光は非常に多目的な適応である）」と述べられており、単なるショーではなく生き残るための適応であることが主題です。',
+      'q7-1': 'ノートの2番は「Environmental Pros」です。本文第3段落でフードマイルの減少が「heavily reducing transportation emissions（輸送による炭素排出を大幅に削減する）」と書かれています。',
+      'q7-2': 'ノートの3番は「Agricultural Pros」です。屋内なので虫が入らず「completely eliminates the need for harmful chemical pesticides（有害な化学農薬の必要性を完全に排除する）」とあります。',
+      'q7-3': 'ノートの4番は「Drawbacks（欠点）」です。自然光の代わりに「millions of artificial LED grow lights（数百万の人工LED栽培ライト）」に重度に依存するため、電気代が高くなります。',
+      'q7-4': 'ノートの5番は「Crop Limitations（作物の限界）」です。葉物野菜には適していますが「wheat, rice, or corn（小麦、米、トウモロコシ）」などの主食作物を育てるのは現在は不可能です。',
+      'q8-1': 'Dr. Singhは「水が買えなければ、代わりに砂糖たっぷりのソーダを買うだろう」と懸念しており、禁止が不健康な選択を強いる（force people to consume unhealthy alternatives）と考えています。',
+      'q8-2': 'Markは「プラスチックが海を破壊している」と述べ、Source Bのグラフも70%が埋め立てられ、20%が海などの環境に流出していることを示しており、共に深刻な環境被害（severe environmental damage）を指摘しています。',
+      'q8-3': '即時禁止に反対しているのは、代替案やインフラ整備が必要だと説くDr. Singh（③）とCarlos（⑤）です。（※Lisaも反対ですが選択肢構成上、代替インフラや副作用の観点で共通するSinghとCarlosが最適です）。彼らは「代替案を用意せずに禁止すると悪影響がある（negative side effects）」と共通して考えています。',
+      'q8-4': 'Source Aの大学の事例では、水の販売を禁止した結果、ソーダの売り上げが25%増加し、学生の砂糖摂取量が増えたため、Dr. Singhの「不健康な飲み物へ誘導される（drives consumers toward unhealthy, sugary drinks）」という意見を強く支持しています。',
+      'q8-5': 'Source Bのグラフでは、リサイクルされているのはわずか10%であり、残り90%は埋め立て地か海にゴミとして捨てられている（90% currently end up as trash）ため、現状のリサイクル推進だけでは不十分だという主張の根拠になります。'
+    };
+
+    const pointWeights = {
+      'q1-1': 2, 'q1-2': 2, 'q1-3': 2,                     // 計6点
+      'q2-1': 3, 'q2-2': 3, 'q2-3': 3, 'q2-4': 3,          // 計12点
+      'q3-1': 3, 'q3-2': 3, 'q3-3': 3,                     // 計9点
+      'q4-1': 3, 'q4-2': 3, 'q4-3': 3, 'q4-4': 3,          // 計12点
+      'q5-1': 4, 'q5-2': 4, 'q5-3': 4, 'q5-4': 4,          // 計16点
+      'q6-1': 3, 'q6-2': 3, 'q6-3': 3, 'q6-4': 3,          // 計12点
+      'q7-1': 4, 'q7-2': 4, 'q7-3': 4, 'q7-4': 4,          // 計16点
+      'q8-1': 3, 'q8-2': 3, 'q8-3': 5, 'q8-4': 3, 'q8-5': 3  // 計17点 (q8-3は完全一致で5点)
+    };
+
+    const maxScores = {
+      1: 6, 2: 12, 3: 9, 4: 12, 5: 16, 6: 12, 7: 16, 8: 17
+    };
+
+    let userScores = {};
+
+    window.onload = updateReportCard;
+
+    function switchTab(tabNum) {
+      for (let i = 1; i <= 9; i++) {
+        const tab = document.getElementById('tab' + i);
+        const navBtn = document.getElementById('nav' + i);
+        if(tab) tab.classList.add('hidden');
+        if(navBtn) {
+          navBtn.classList.remove('bg-blue-600', 'bg-emerald-700', 'text-white', 'text-emerald-100', 'shadow-sm');
+          navBtn.classList.add('bg-slate-700', 'text-slate-300', 'hover:bg-slate-600');
+        }
+      }
+      
+      const targetTab = document.getElementById('tab' + tabNum);
+      if(targetTab) {
+        targetTab.classList.remove('hidden');
+        targetTab.classList.add('fade-in');
+      }
+      
+      const targetNav = document.getElementById('nav' + tabNum);
+      if(targetNav) {
+        targetNav.classList.remove('bg-slate-700', 'text-slate-300', 'hover:bg-slate-600');
+        if(tabNum === 9) {
+            targetNav.classList.add('bg-emerald-600', 'text-white', 'shadow-sm');
+            calculateTotal(); 
+        } else {
+            targetNav.classList.add('bg-blue-600', 'text-white', 'shadow-sm');
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function gradeSection(tabNum) {
+      const section = document.getElementById('tab' + tabNum);
+      const questions = section.querySelectorAll('.question-block');
+      
+      let allAnswered = true;
+      questions.forEach(q => {
+        const qId = q.getAttribute('data-qid');
+        if (q.querySelector('.order-select')) {
+          let selects = q.querySelectorAll('.order-select');
+          selects.forEach(s => { if(s.value === "") allAnswered = false; });
+        } else if (qId === 'q8-3') {
+           let checkboxes = q.querySelectorAll('input[type="checkbox"]:checked');
+           let radio = q.querySelector('input[type="radio"]:checked');
+           if (checkboxes.length !== 2 || !radio) allAnswered = false;
+        } else if (q.querySelector('input[type="checkbox"]')) {
+           let checked = q.querySelectorAll('input:checked');
+           if (checked.length === 0) allAnswered = false; 
+        } else {
+           if (!q.querySelector('input:checked')) allAnswered = false;
+        }
+      });
+      
+      if (!allAnswered) {
+        alert('すべての問題（順序や複数選択の過不足を含む）に回答してください。');
+        return;
+      }
+      
+      let correctCount = 0;
+      let earnedPoints = 0;
+
+      questions.forEach(qBlock => {
+        const qId = qBlock.getAttribute('data-qid');
+        const correct = answers[qId];
+        const pointValue = pointWeights[qId];
+        let isCorrect = false;
+        let userAnswerStr = "";
+
+        if (qBlock.querySelector('.order-select')) {
+          let selects = qBlock.querySelectorAll('.order-select');
+          selects.forEach(s => userAnswerStr += s.value);
+          if (userAnswerStr === correct || (Array.isArray(correct) && correct.includes(userAnswerStr))) isCorrect = true;
+        } else if (qId === 'q8-3') {
+           let checks = Array.from(qBlock.querySelectorAll('input[type="checkbox"]:checked')).map(el => el.value);
+           let radio = qBlock.querySelector('input[type="radio"]:checked').value;
+           let correctChecks = [correct[0], correct[1]]; 
+           let correctRadio = correct[2]; 
+           if (checks.length === 2 && checks.includes(correctChecks[0]) && checks.includes(correctChecks[1]) && radio === correctRadio) {
+               isCorrect = true;
+           }
+        } else if (qBlock.querySelector('input[type="checkbox"]')) {
+           let checkedVals = Array.from(qBlock.querySelectorAll('input:checked')).map(el => el.value);
+           if (Array.isArray(correct)) {
+             if (checkedVals.length === correct.length && checkedVals.every(v => correct.includes(v))) {
+               isCorrect = true;
+             }
+           }
+        } else {
+           let checked = qBlock.querySelector('input:checked');
+           if (checked && checked.value === correct) isCorrect = true;
+        }
+        
+        qBlock.querySelectorAll('input, select').forEach(input => {
+          input.disabled = true;
+          if(input.parentElement.tagName === 'LABEL') input.parentElement.classList.remove('hover:bg-blue-50', 'cursor-pointer');
+        });
+        
+        const expDiv = qBlock.querySelector('.explanation');
+        expDiv.classList.remove('hidden');
+        
+        if (isCorrect) {
+          correctCount++;
+          earnedPoints += pointValue;
+          expDiv.innerHTML = `<span class="font-bold text-green-700 text-lg">✓ 正解！ (+${pointValue}点)</span><p class="mt-2 text-slate-700 leading-relaxed">${explanations[qId]}</p>`;
+          expDiv.className = "explanation mt-4 p-4 rounded-lg text-sm bg-green-50 border border-green-300 shadow-inner";
+        } else {
+          expDiv.innerHTML = `<span class="font-bold text-red-700 text-lg">✗ 不正解</span><p class="mt-2 text-slate-700 leading-relaxed">${explanations[qId]}</p>`;
+          expDiv.className = "explanation mt-4 p-4 rounded-lg text-sm bg-red-50 border border-red-300 shadow-inner";
+        }
+      });
+      
+      userScores[tabNum] = earnedPoints;
+      
+      section.querySelector('.grade-btn').classList.add('hidden');
+      
+      let nextBtnHtml = '';
+      if(tabNum < 8) {
+        nextBtnHtml = `<button onclick="switchTab(${tabNum+1})" class="ml-4 bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold py-3 px-6 rounded-full transition-colors">次の大問へ進む</button>`;
+      } else {
+        nextBtnHtml = `<button onclick="switchTab(9)" class="ml-4 bg-emerald-100 hover:bg-emerald-200 text-emerald-800 font-bold py-3 px-6 rounded-full transition-colors">総合結果を見る</button>`;
+      }
+
+      let resultDiv = document.createElement('div');
+      resultDiv.className = "flex flex-col sm:flex-row justify-center items-center mt-6 fade-in gap-4";
+      resultDiv.innerHTML = `<div class="bg-white px-8 py-4 rounded-full shadow border border-gray-200 text-xl font-bold">得点: <span class="text-blue-600 text-3xl font-black">${earnedPoints}</span> / ${maxScores[tabNum]} 点</div> ${nextBtnHtml}`;
+      section.querySelector('.space-y-6').appendChild(resultDiv);
+
+      updateReportCard();
+    }
+
+    function updateReportCard() {
+      let totalEarned = 0;
+      for(let i = 1; i <= 8; i++) {
+        if(userScores[i] !== undefined) {
+          totalEarned += userScores[i];
+          let qScoreEl = document.getElementById(`score-q${i}`);
+          if (qScoreEl) qScoreEl.innerText = userScores[i];
+        }
+      }
+      let totalEl = document.getElementById('score-total');
+      if (totalEl) totalEl.innerText = totalEarned;
+      let pctEl = document.getElementById('score-percentage');
+      if (pctEl) pctEl.innerText = totalEarned;
+    }
+
+    function calculateTotal() {
+      const uncompletedWarning = document.getElementById('uncompleted-warning');
+      const resultsContent = document.getElementById('results-content');
+      
+      if (Object.keys(userScores).length < 8) {
+        uncompletedWarning.classList.remove('hidden');
+        resultsContent.classList.add('hidden');
+      } else {
+        uncompletedWarning.classList.add('hidden');
+        resultsContent.classList.remove('hidden');
+        
+        let totalScore = 0;
+        for (let i = 1; i <= 8; i++) {
+          const score = userScores[i] || 0;
+          document.getElementById(`score-q${i}`).innerText = score;
+          totalScore += score;
+        }
+        
+        document.getElementById('score-total').innerText = totalScore;
+        document.getElementById('score-percentage').innerText = totalScore; 
+        
+        const messageEl = document.getElementById('score-message');
+        if (totalScore >= 90) {
+          messageEl.innerText = "素晴らしい成績です！本番でもこの調子で頑張りましょう。";
+          messageEl.className = "mt-6 text-lg font-bold text-center text-green-600";
+        } else if (totalScore >= 75) {
+          messageEl.innerText = "高得点です！間違えた問題を復習してさらに上を目指しましょう。";
+          messageEl.className = "mt-6 text-lg font-bold text-center text-blue-600";
+        } else if (totalScore >= 60) {
+          messageEl.innerText = "平均的なスコアです。長文やグラフの読み取りを重点的に強化しましょう。";
+          messageEl.className = "mt-6 text-lg font-bold text-center text-orange-600";
+        } else {
+          messageEl.innerText = "基礎からの復習が必要です。まずは単語と文法をしっかり固めましょう。";
+          messageEl.className = "mt-6 text-lg font-bold text-center text-red-600";
+        }
+      }
+    }
+  </script>
+</body>
+</html>
+`
